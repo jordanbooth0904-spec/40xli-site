@@ -1,7 +1,7 @@
 {
- "updated": "2026-11-28T23:46:57Z",
+ "updated": "2026-11-29T07:43:44Z",
  "cutoff": "2026-10-19T12:00:00Z",
- "lastMessageId": "1576380230833275053",
+ "lastMessageId": "1576486542627840054",
  "autoMatched": {
   "588053": "garrett-walden",
   "GARRETT D WALDEN": "garrett-walden",
@@ -118,15 +118,51 @@
    "recent": []
   },
   "kai-collymore": {
-   "irating": 4329,
+   "irating": 4180,
    "peak": 4851,
    "add": {
-    "starts": 33,
-    "wins": 4,
-    "top5": 11
+    "starts": 37,
+    "wins": 5,
+    "top5": 12
    },
-   "lastRace": "2026-11-28T22:15:00Z",
+   "lastRace": "2026-11-29T05:15:00Z",
    "recent": [
+    {
+     "start": "2026-11-29T05:15:00Z",
+     "series": "INDYCAR Series - Oval - Fixed",
+     "track": "[Legacy] Michigan International Speedway - 2009",
+     "finish": 1,
+     "field": 20,
+     "irating": 4180,
+     "change": 32
+    },
+    {
+     "start": "2026-11-29T03:15:00Z",
+     "series": "INDYCAR Series - Oval - Fixed",
+     "track": "[Legacy] Michigan International Speedway - 2009",
+     "finish": 16,
+     "field": 23,
+     "irating": 4148,
+     "change": -78
+    },
+    {
+     "start": "2026-11-29T02:15:00Z",
+     "series": "INDYCAR Series - Oval - Fixed",
+     "track": "[Legacy] Michigan International Speedway - 2009",
+     "finish": 7,
+     "field": 15,
+     "irating": 4226,
+     "change": -1
+    },
+    {
+     "start": "2026-11-29T01:15:00Z",
+     "series": "INDYCAR Series - Oval - Fixed",
+     "track": "[Legacy] Michigan International Speedway - 2009",
+     "finish": 13,
+     "field": 15,
+     "irating": 4227,
+     "change": -102
+    },
     {
      "start": "2026-11-28T22:15:00Z",
      "series": "INDYCAR Series - Oval - Fixed",
@@ -135,42 +171,6 @@
      "field": 17,
      "irating": 4329,
      "change": 53
-    },
-    {
-     "start": "2026-11-28T19:15:00Z",
-     "series": "INDYCAR Series - Oval - Fixed",
-     "track": "[Legacy] Michigan International Speedway - 2009",
-     "finish": 8,
-     "field": 16,
-     "irating": 4276,
-     "change": -30
-    },
-    {
-     "start": "2026-11-28T18:15:00Z",
-     "series": "INDYCAR Series - Oval - Fixed",
-     "track": "[Legacy] Michigan International Speedway - 2009",
-     "finish": 8,
-     "field": 25,
-     "irating": 4306,
-     "change": -12
-    },
-    {
-     "start": "2026-11-28T17:15:00Z",
-     "series": "INDYCAR Series - Oval - Fixed",
-     "track": "[Legacy] Michigan International Speedway - 2009",
-     "finish": 3,
-     "field": 26,
-     "irating": 4318,
-     "change": 41
-    },
-    {
-     "start": "2026-11-28T05:15:00Z",
-     "series": "INDYCAR Series - Oval - Fixed",
-     "track": "[Legacy] Michigan International Speedway - 2009",
-     "finish": 11,
-     "field": 18,
-     "irating": 4277,
-     "change": -65
     }
    ]
   },
@@ -1306,6 +1306,58 @@
    "sof": "2979",
    "car": "Dallara IR18",
    "start": "2026-11-28T22:15:00Z"
+  },
+  {
+   "id": "1576423481854402702",
+   "code": "B6FADB",
+   "series": "INDYCAR Series - Oval - Fixed",
+   "track": "[Legacy] Michigan International Speedway - 2009",
+   "finish": 13,
+   "field": 15,
+   "irating": 4227,
+   "change": -102,
+   "sof": "2751",
+   "car": "Dallara IR18",
+   "start": "2026-11-29T01:15:00Z"
+  },
+  {
+   "id": "1576444117859311720",
+   "code": "B6FADB",
+   "series": "INDYCAR Series - Oval - Fixed",
+   "track": "[Legacy] Michigan International Speedway - 2009",
+   "finish": 7,
+   "field": 15,
+   "irating": 4226,
+   "change": -1,
+   "sof": "3524",
+   "car": "Dallara IR18",
+   "start": "2026-11-29T02:15:00Z"
+  },
+  {
+   "id": "1576454862391214131",
+   "code": "B6FADB",
+   "series": "INDYCAR Series - Oval - Fixed",
+   "track": "[Legacy] Michigan International Speedway - 2009",
+   "finish": 16,
+   "field": 23,
+   "irating": 4148,
+   "change": -78,
+   "sof": "2182",
+   "car": "Dallara IR18",
+   "start": "2026-11-29T03:15:00Z"
+  },
+  {
+   "id": "1576486542627840054",
+   "code": "B6FADB",
+   "series": "INDYCAR Series - Oval - Fixed",
+   "track": "[Legacy] Michigan International Speedway - 2009",
+   "finish": 1,
+   "field": 20,
+   "irating": 4180,
+   "change": 32,
+   "sof": "1603",
+   "car": "Dallara IR18",
+   "start": "2026-11-29T05:15:00Z"
   }
  ]
 }
