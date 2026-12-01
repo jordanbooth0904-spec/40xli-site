@@ -1,7 +1,7 @@
 {
- "updated": "2026-11-30T11:54:47Z",
+ "updated": "2026-12-01T02:41:03Z",
  "cutoff": "2026-10-19T12:00:00Z",
- "lastMessageId": "1576812496038404109",
+ "lastMessageId": "1577140991440191589",
  "autoMatched": {
   "588053": "garrett-walden",
   "GARRETT D WALDEN": "garrett-walden",
@@ -118,15 +118,33 @@
    "recent": []
   },
   "kai-collymore": {
-   "irating": 4148,
+   "irating": 4145,
    "peak": 4851,
    "add": {
-    "starts": 41,
+    "starts": 43,
     "wins": 5,
-    "top5": 13
+    "top5": 14
    },
-   "lastRace": "2026-11-30T03:15:00Z",
+   "lastRace": "2026-12-01T00:15:00Z",
    "recent": [
+    {
+     "start": "2026-12-01T00:15:00Z",
+     "series": "INDYCAR Series - Oval - Fixed",
+     "track": "Talladega Superspeedway",
+     "finish": 2,
+     "field": 24,
+     "irating": 4145,
+     "change": 84
+    },
+    {
+     "start": "2026-11-30T23:15:00Z",
+     "series": "INDYCAR Series - Oval - Fixed",
+     "track": "[Legacy] Michigan International Speedway - 2009",
+     "finish": 12,
+     "field": 14,
+     "irating": 4061,
+     "change": -87
+    },
     {
      "start": "2026-11-30T03:15:00Z",
      "series": "INDYCAR Series - Oval - Fixed",
@@ -153,24 +171,6 @@
      "field": 18,
      "irating": 4130,
      "change": 46
-    },
-    {
-     "start": "2026-11-30T00:15:00Z",
-     "series": "INDYCAR Series - Oval - Fixed",
-     "track": "[Legacy] Michigan International Speedway - 2009",
-     "finish": 16,
-     "field": 17,
-     "irating": 4084,
-     "change": -96
-    },
-    {
-     "start": "2026-11-29T05:15:00Z",
-     "series": "INDYCAR Series - Oval - Fixed",
-     "track": "[Legacy] Michigan International Speedway - 2009",
-     "finish": 1,
-     "field": 20,
-     "irating": 4180,
-     "change": 32
     }
    ]
   },
@@ -1410,6 +1410,32 @@
    "sof": "3797",
    "car": "Dallara IR18",
    "start": "2026-11-30T03:15:00Z"
+  },
+  {
+   "id": "1577116631514222704",
+   "code": "B6FADB",
+   "series": "INDYCAR Series - Oval - Fixed",
+   "track": "[Legacy] Michigan International Speedway - 2009",
+   "finish": 12,
+   "field": 14,
+   "irating": 4061,
+   "change": -87,
+   "sof": "3148",
+   "car": "Dallara IR18",
+   "start": "2026-11-30T23:15:00Z"
+  },
+  {
+   "id": "1577140991440191589",
+   "code": "B6FADB",
+   "series": "INDYCAR Series - Oval - Fixed",
+   "track": "Talladega Superspeedway",
+   "finish": 2,
+   "field": 24,
+   "irating": 4145,
+   "change": 84,
+   "sof": "3834",
+   "car": "Dallara IR18",
+   "start": "2026-12-01T00:15:00Z"
   }
  ]
 }
