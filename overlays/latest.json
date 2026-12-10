@@ -1,7 +1,7 @@
 {
-  "version": "1.5.0",
+  "version": "1.6.0",
   "url": "https://40xli.com/overlays/download/",
-  "notes": "New Tire Call (four vs two tires vs fuel only) and Pit Now or Wait widgets, based on your tire wear, fuel and pit time. They only show the numbers; the app never changes your pit settings.",
-  "patch": { "url": "https://40xli.com/overlays/files/40XLI-Overlays-Update-1.5.0.hud", "sha256": "fc0368d2f86b821ae03fd707d111b1adcb34cedb739812ada679610c0b6a33e3", "size": 239729, "shell": 1 },
-  "installer": { "url": "https://40xli.com/overlays/files/40XLI-Overlays-Setup-1.5.0.exe", "sha256": "bcf4e001a2db9692e4903352bf6160ac032f36401686f6670d93ac5d89af5f34", "size": 84402702 }
+  "notes": "New widgets: Corner Coach (each corner vs your best lap), Fuel Meter (fuel used this lap vs target, live), Damage (repair times) and Mini Dash.",
+  "patch": { "url": "https://40xli.com/overlays/files/40XLI-Overlays-Update-1.6.0.hud", "sha256": "64ef34f27de4c8abb30fcf81030432eecf2fa9283f8c6548e4d950b6e2284be7", "size": 250324, "shell": 1 },
+  "installer": { "url": "https://40xli.com/overlays/files/40XLI-Overlays-Setup-1.6.0.exe", "sha256": "e3e0e6ff8c8ce682b0affc3ee0b22398c00b34c9afb2ff883acfc7c8eb36e7ce", "size": 84426747 }
 }
