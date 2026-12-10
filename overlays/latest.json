@@ -1,7 +1,7 @@
 {
-  "version": "1.4.0",
+  "version": "1.5.0",
   "url": "https://40xli.com/overlays/download/",
-  "notes": "New Pit Rejoin widget: shows where you'd come out if you pitted now, the cars you'd come out between, and the time lost slowing down, on pit road, stopped and getting back up to speed. Track map can show a ghost dot at your rejoin spot.",
-  "patch": { "url": "https://40xli.com/overlays/files/40XLI-Overlays-Update-1.4.0.hud", "sha256": "87ffe68f0762685aa51dfed9e7c079e47dbf13920670346331360df4d8068dee", "size": 230486, "shell": 1 },
-  "installer": { "url": "https://40xli.com/overlays/files/40XLI-Overlays-Setup-1.4.0.exe", "sha256": "6ceb0bbe19188d49d9e17efd8e38b95ad7c9f67b2a34e8262e9d5a8c7108db42", "size": 84419059 }
+  "notes": "New Tire Call (four vs two tires vs fuel only) and Pit Now or Wait widgets, based on your tire wear, fuel and pit time. They only show the numbers; the app never changes your pit settings.",
+  "patch": { "url": "https://40xli.com/overlays/files/40XLI-Overlays-Update-1.5.0.hud", "sha256": "fc0368d2f86b821ae03fd707d111b1adcb34cedb739812ada679610c0b6a33e3", "size": 239729, "shell": 1 },
+  "installer": { "url": "https://40xli.com/overlays/files/40XLI-Overlays-Setup-1.5.0.exe", "sha256": "bcf4e001a2db9692e4903352bf6160ac032f36401686f6670d93ac5d89af5f34", "size": 84402702 }
 }
