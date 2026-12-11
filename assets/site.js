@@ -3,8 +3,8 @@
   'use strict';
 
   var FORM_ENDPOINT = 'https://script.google.com/macros/s/AKfycbzRNe2rOOaEVlfIktlL9d__EQVIEOLRgWlyVvt1DxMGvK-qhkTQX-AktbQqPY8dJFhemQ/exec';
-  var HUB_DATA = 'https://jordanbooth0904-spec.github.io/inrs-league-hub/data.json';
-  var HUB_BASE = 'https://jordanbooth0904-spec.github.io/inrs-league-hub/';
+  var HUB_DATA = 'https://inrs.page/data.json';
+  var HUB_BASE = 'https://inrs.page/';
 
   /* The League Hub keeps only the current season in data.json; finished seasons move to
      data/cup-YYYY.json (listed in data/seasons.json). Load the current season plus the
