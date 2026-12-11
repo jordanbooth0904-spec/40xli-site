@@ -4,6 +4,38 @@
 
   var FORM_ENDPOINT = 'https://script.google.com/macros/s/AKfycbzRNe2rOOaEVlfIktlL9d__EQVIEOLRgWlyVvt1DxMGvK-qhkTQX-AktbQqPY8dJFhemQ/exec';
   var HUB_DATA = 'https://jordanbooth0904-spec.github.io/inrs-league-hub/data.json';
+  var HUB_BASE = 'https://jordanbooth0904-spec.github.io/inrs-league-hub/';
+
+  /* The League Hub keeps only the current season in data.json; finished seasons move to
+     data/cup-YYYY.json (listed in data/seasons.json). Load the current season plus the
+     archived Cup seasons from the last two years so results carry across the off-season. */
+  var hubPromise = null;
+  function loadHub() {
+    if (hubPromise) return hubPromise;
+    function get(u) {
+      return fetch(u, { cache: 'no-store' }).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; });
+    }
+    hubPromise = Promise.all([get(HUB_DATA), get(HUB_BASE + 'data/seasons.json')]).then(function (res) {
+      var cur = res[0], idx = res[1];
+      if (!cur || !Array.isArray(cur.races)) return null;
+      var curYear = +((cur.settings && cur.settings.season) || cur.year || new Date().getFullYear());
+      var files = ((idx && idx.seasons) || []).filter(function (x) {
+        return x.series === 'cup' && x.file && !x.main && +x.year >= curYear - 2 && +x.year < curYear;
+      }).map(function (x) { return get(HUB_BASE + x.file); });
+      return Promise.all(files).then(function (olds) {
+        var seen = {}, races = [];
+        [cur].concat(olds).forEach(function (d) {
+          (d && d.races || []).forEach(function (r) {
+            var k = String(r.date).slice(0, 10) + '|' + r.track;  // ids restart each season
+            if (!seen[k]) { seen[k] = 1; races.push(r); }
+          });
+        });
+        races.sort(function (a, b) { return new Date(a.date) - new Date(b.date); });
+        return { settings: cur.settings || {}, races: races };
+      });
+    });
+    return hubPromise;
+  }
 
   // League Hub driver ids for the 40XLI roster -> number shown on this site
   var ROSTER = {
@@ -31,9 +63,9 @@
   /* ---------- Next race box (home page) ---------- */
   function nextRace() {
     if (!$('nr-track') || !window.fetch) return;
-    fetch(HUB_DATA, { cache: 'no-store' }).then(function (r) { return r.ok ? r.json() : null; }).then(function (d) {
-      if (!d || !Array.isArray(d.races)) return;
-      var races = d.races.slice().sort(function (a, b) { return new Date(a.date) - new Date(b.date); });
+    loadHub().then(function (d) {
+      if (!d) return;
+      var races = d.races;
       var now = Date.now();
       var done = races.filter(function (r) { return r.results && r.results.length; });
 
@@ -212,7 +244,7 @@
     var m = location.pathname.match(/\/drivers\/([^/]+)\/?/);
     if (!m || !window.fetch) return;
     var slug = m[1];
-    Promise.all([getJSON(RAW + 'drivers.json'), getJSON(RAW + 'official.json'), getJSON(HUB_DATA)]).then(function (res) {
+    Promise.all([getJSON(RAW + 'drivers.json'), getJSON(RAW + 'official.json'), loadHub()]).then(function (res) {
       var cfg = res[0], off = res[1], hub = res[2];
       if (!cfg || !cfg.drivers || !cfg.drivers[slug]) return;
       var me = cfg.drivers[slug];
