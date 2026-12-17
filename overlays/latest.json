@@ -1,7 +1,7 @@
 {
-  "version": "1.6.0",
+  "version": "1.7.0",
   "url": "https://40xli.com/overlays/download/",
-  "notes": "New widgets: Corner Coach (each corner vs your best lap), Fuel Meter (fuel used this lap vs target, live), Damage (repair times) and Mini Dash.",
-  "patch": { "url": "https://40xli.com/overlays/files/40XLI-Overlays-Update-1.6.0.hud", "sha256": "64ef34f27de4c8abb30fcf81030432eecf2fa9283f8c6548e4d950b6e2284be7", "size": 250324, "shell": 1 },
-  "installer": { "url": "https://40xli.com/overlays/files/40XLI-Overlays-Setup-1.6.0.exe", "sha256": "e3e0e6ff8c8ce682b0affc3ee0b22398c00b34c9afb2ff883acfc7c8eb36e7ce", "size": 84426747 }
+  "notes": "New: 40XLI Pro. Tire Call, Pit Now or Wait, Corner Coach, lap logging, live coach view and session reports are now Pro. Had the app before today? You get Pro free for life as a thank-you.",
+  "patch": { "url": "https://40xli.com/overlays/files/40XLI-Overlays-Update-1.7.0.hud", "sha256": "bb0b3359ca6c2b421a3a58fcffcf1ace2c4b2108cd11b207ea4554660987755a", "size": 265914, "shell": 1 },
+  "installer": { "url": "https://40xli.com/overlays/files/40XLI-Overlays-Setup-1.7.0.exe", "sha256": "8ef320fc0c0d7a6b27520e652a6c888eb9c983146ec596404d136e40c2ed99cf", "size": 84435212 }
 }
