@@ -1,7 +1,7 @@
 {
-  "version": "1.7.1",
+  "version": "1.8.0",
   "url": "https://40xli.com/overlays/download/",
-  "notes": "Right-click now works in text boxes (Cut, Copy, Paste), and the Pro key box has a Paste button.",
-  "patch": { "url": "https://40xli.com/overlays/files/40XLI-Overlays-Update-1.7.1.hud", "sha256": "7c10abf1a59615d0d2ec3d9d65087b20266b93879a7b99491a83e6aec022096b", "size": 266472, "shell": 1 },
-  "installer": { "url": "https://40xli.com/overlays/files/40XLI-Overlays-Setup-1.7.1.exe", "sha256": "a940cfae0af29061b4f1c590ccc0f4d3f425f6ab70b94119be11a34eadfdca43", "size": 84425626 }
+  "notes": "New: VR headset support. Your widgets can now show inside SteamVR headsets (Bigscreen Beyond, Index, Vive, Pimax). Turn it on in Settings, VR headset.",
+  "patch": { "url": "https://40xli.com/overlays/files/40XLI-Overlays-Update-1.8.0.hud", "sha256": "91ba84c97a4c6b5efabb869a25deeb19b6a0d03e75b4d96991c3410d45cbda45", "size": 779539, "shell": 1 },
+  "installer": { "url": "https://40xli.com/overlays/files/40XLI-Overlays-Setup-1.8.0.exe", "sha256": "825597452c3dd3ec8b41963e21ee3e72a74fab001f4e589c0df4ad0be56d7f73", "size": 84721897 }
 }
