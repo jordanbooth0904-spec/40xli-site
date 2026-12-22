@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-14T14:33:14Z",
+ "updated": "2026-12-22T06:51:31Z",
  "cutoff": "2026-10-19T12:00:00Z",
- "lastMessageId": "1581835320801108009",
+ "lastMessageId": "1584800223371198555",
  "autoMatched": {
   "588053": "garrett-walden",
   "GARRETT D WALDEN": "garrett-walden",
@@ -118,15 +118,24 @@
    "recent": []
   },
   "kai-collymore": {
-   "irating": 4140,
+   "irating": 4189,
    "peak": 4851,
    "add": {
-    "starts": 47,
+    "starts": 48,
     "wins": 6,
     "top5": 15
    },
-   "lastRace": "2026-12-14T00:00:00Z",
+   "lastRace": "2026-12-22T04:15:00Z",
    "recent": [
+    {
+     "start": "2026-12-22T04:15:00Z",
+     "series": "NASCAR Class C Series - Fixed",
+     "track": "Talladega Superspeedway",
+     "finish": 8,
+     "field": 24,
+     "irating": 4189,
+     "change": 49
+    },
     {
      "start": "2026-12-14T00:00:00Z",
      "series": "13th Week NASCAR iRacing Truck Series",
@@ -162,15 +171,6 @@
      "field": 17,
      "irating": 4094,
      "change": -51
-    },
-    {
-     "start": "2026-12-01T00:15:00Z",
-     "series": "INDYCAR Series - Oval - Fixed",
-     "track": "Talladega Superspeedway",
-     "finish": 2,
-     "field": 24,
-     "irating": 4145,
-     "change": 84
     }
    ]
   },
@@ -1488,6 +1488,19 @@
    "sof": "5139",
    "car": "NASCAR Truck Ford F150",
    "start": "2026-12-14T00:00:00Z"
+  },
+  {
+   "id": "1584800223371198555",
+   "code": "B6FADB",
+   "series": "NASCAR Class C Series - Fixed",
+   "track": "Talladega Superspeedway",
+   "finish": 8,
+   "field": 24,
+   "irating": 4189,
+   "change": 49,
+   "sof": "4559",
+   "car": "NASCAR Truck Ford F150",
+   "start": "2026-12-22T04:15:00Z"
   }
  ]
 }
