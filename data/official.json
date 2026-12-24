@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-23T11:39:51Z",
+ "updated": "2026-12-24T00:30:54Z",
  "cutoff": "2026-10-19T12:00:00Z",
- "lastMessageId": "1585172563347374164",
+ "lastMessageId": "1585399750339993663",
  "autoMatched": {
   "588053": "garrett-walden",
   "GARRETT D WALDEN": "garrett-walden",
@@ -50,15 +50,33 @@
    ]
   },
   "eric-labombard": {
-   "irating": 6156,
+   "irating": 6214,
    "peak": 6925,
    "add": {
-    "starts": 20,
-    "wins": 5,
-    "top5": 10
+    "starts": 22,
+    "wins": 6,
+    "top5": 12
    },
-   "lastRace": "2026-11-23T19:15:00Z",
+   "lastRace": "2026-12-23T20:00:00Z",
    "recent": [
+    {
+     "start": "2026-12-23T20:00:00Z",
+     "series": "NASCAR Class A Series - Fixed",
+     "track": "[Legacy] Texas Motor Speedway - 2009",
+     "finish": 1,
+     "field": 23,
+     "irating": 6214,
+     "change": 38
+    },
+    {
+     "start": "2026-12-23T19:00:00Z",
+     "series": "NASCAR O'Reilly Auto Parts Series - Fixed",
+     "track": "[Legacy] Pocono Raceway - 2009",
+     "finish": 2,
+     "field": 19,
+     "irating": 6176,
+     "change": 20
+    },
     {
      "start": "2026-11-23T19:15:00Z",
      "series": "NASCAR Class C Series - Fixed",
@@ -85,24 +103,6 @@
      "field": 20,
      "irating": 6356,
      "change": 10
-    },
-    {
-     "start": "2026-11-14T20:45:00Z",
-     "series": "ARCA Menards Series",
-     "track": "Homestead Miami Speedway",
-     "finish": 10,
-     "field": 23,
-     "irating": 6346,
-     "change": -28
-    },
-    {
-     "start": "2026-11-14T18:30:00Z",
-     "series": "NASCAR Class A Series",
-     "track": "Michigan International Speedway",
-     "finish": 4,
-     "field": 26,
-     "irating": 6374,
-     "change": 27
     }
    ]
   },
@@ -1527,6 +1527,32 @@
    "sof": "4942",
    "car": "NASCAR Truck Ford F150",
    "start": "2026-12-23T04:15:00Z"
+  },
+  {
+   "id": "1585386679835955212",
+   "code": "01B2F4",
+   "series": "NASCAR O'Reilly Auto Parts Series - Fixed",
+   "track": "[Legacy] Pocono Raceway - 2009",
+   "finish": 2,
+   "field": 19,
+   "irating": 6176,
+   "change": 20,
+   "sof": "2782",
+   "car": "NASCAR O'Reilly Chevrolet Camaro",
+   "start": "2026-12-23T19:00:00Z"
+  },
+  {
+   "id": "1585399750339993663",
+   "code": "01B2F4",
+   "series": "NASCAR Class A Series - Fixed",
+   "track": "[Legacy] Texas Motor Speedway - 2009",
+   "finish": 1,
+   "field": 23,
+   "irating": 6214,
+   "change": 38,
+   "sof": "3180",
+   "car": "NASCAR Cup Series Next Gen Chevrolet Camaro ZL1",
+   "start": "2026-12-23T20:00:00Z"
   }
  ]
 }
