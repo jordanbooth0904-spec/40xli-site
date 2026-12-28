@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-27T22:28:55Z",
+ "updated": "2026-12-28T19:14:59Z",
  "cutoff": "2026-10-19T12:00:00Z",
- "lastMessageId": "1586840127693525145",
+ "lastMessageId": "1587164965473620090",
  "autoMatched": {
   "588053": "garrett-walden",
   "GARRETT D WALDEN": "garrett-walden",
@@ -118,15 +118,33 @@
    "recent": []
   },
   "kai-collymore": {
-   "irating": 4282,
+   "irating": 4373,
    "peak": 4851,
    "add": {
-    "starts": 53,
-    "wins": 6,
-    "top5": 17
+    "starts": 55,
+    "wins": 7,
+    "top5": 19
    },
-   "lastRace": "2026-12-27T19:15:00Z",
+   "lastRace": "2026-12-28T16:45:00Z",
    "recent": [
+    {
+     "start": "2026-12-28T16:45:00Z",
+     "series": "ARCA Menards Series",
+     "track": "Michigan International Speedway",
+     "finish": 1,
+     "field": 20,
+     "irating": 4373,
+     "change": 68
+    },
+    {
+     "start": "2026-12-28T15:45:00Z",
+     "series": "ARCA Menards Series",
+     "track": "Michigan International Speedway",
+     "finish": 5,
+     "field": 19,
+     "irating": 4305,
+     "change": 23
+    },
     {
      "start": "2026-12-27T19:15:00Z",
      "series": "NASCAR Class C Series - Fixed",
@@ -153,24 +171,6 @@
      "field": 22,
      "irating": 4357,
      "change": -7
-    },
-    {
-     "start": "2026-12-23T04:15:00Z",
-     "series": "NASCAR Class C Series - Fixed",
-     "track": "Talladega Superspeedway",
-     "finish": 2,
-     "field": 24,
-     "irating": 4364,
-     "change": 106
-    },
-    {
-     "start": "2026-12-22T18:15:00Z",
-     "series": "NASCAR Class C Series - Fixed",
-     "track": "Talladega Superspeedway",
-     "finish": 2,
-     "field": 22,
-     "irating": 4258,
-     "change": 69
     }
    ]
   },
@@ -1605,6 +1605,32 @@
    "sof": "3775",
    "car": "NASCAR Truck Ford F150",
    "start": "2026-12-27T19:15:00Z"
+  },
+  {
+   "id": "1587142760559943711",
+   "code": "B6FADB",
+   "series": "ARCA Menards Series",
+   "track": "Michigan International Speedway",
+   "finish": 5,
+   "field": 19,
+   "irating": 4305,
+   "change": 23,
+   "sof": "3011",
+   "car": "ARCA Ford Mustang",
+   "start": "2026-12-28T15:45:00Z"
+  },
+  {
+   "id": "1587164965473620090",
+   "code": "B6FADB",
+   "series": "ARCA Menards Series",
+   "track": "Michigan International Speedway",
+   "finish": 1,
+   "field": 20,
+   "irating": 4373,
+   "change": 68,
+   "sof": "3159",
+   "car": "ARCA Ford Mustang",
+   "start": "2026-12-28T16:45:00Z"
   }
  ]
 }
