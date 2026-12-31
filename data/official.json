@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-31T09:37:35Z",
+ "updated": "2026-12-31T23:44:43Z",
  "cutoff": "2026-10-19T12:00:00Z",
- "lastMessageId": "1588031951166513336",
+ "lastMessageId": "1588339619353600103",
  "autoMatched": {
   "588053": "garrett-walden",
   "GARRETT D WALDEN": "garrett-walden",
@@ -197,15 +197,33 @@
    "recent": []
   },
   "corey-ennis": {
-   "irating": 2755,
+   "irating": 2684,
    "peak": 3388,
    "add": {
-    "starts": 2,
+    "starts": 4,
     "wins": 0,
     "top5": 2
    },
-   "lastRace": "2026-11-17T00:00:00Z",
+   "lastRace": "2026-12-31T22:30:00Z",
    "recent": [
+    {
+     "start": "2026-12-31T22:30:00Z",
+     "series": "NASCAR Class A Series",
+     "track": "Rockingham Speedway",
+     "finish": 13,
+     "field": 28,
+     "irating": 2684,
+     "change": 1
+    },
+    {
+     "start": "2026-12-31T22:00:00Z",
+     "series": "NASCAR Class A Series - Fixed",
+     "track": "Rockingham Speedway",
+     "finish": 15,
+     "field": 16,
+     "irating": 2683,
+     "change": -72
+    },
     {
      "start": "2026-11-17T00:00:00Z",
      "series": "NASCAR Class A Series - Fixed",
@@ -1644,6 +1662,32 @@
    "sof": "4078",
    "car": "Dallara IR18",
    "start": "2026-12-31T02:15:00Z"
+  },
+  {
+   "id": "1588329811875733555",
+   "code": "A732C1",
+   "series": "NASCAR Class A Series - Fixed",
+   "track": "Rockingham Speedway",
+   "finish": 15,
+   "field": 16,
+   "irating": 2683,
+   "change": -72,
+   "sof": "3003",
+   "car": "NASCAR Cup Series Next Gen Toyota Camry",
+   "start": "2026-12-31T22:00:00Z"
+  },
+  {
+   "id": "1588339619353600103",
+   "code": "A732C1",
+   "series": "NASCAR Class A Series",
+   "track": "Rockingham Speedway",
+   "finish": 13,
+   "field": 28,
+   "irating": 2684,
+   "change": 1,
+   "sof": "2299",
+   "car": "NASCAR Cup Series Next Gen Toyota Camry",
+   "start": "2026-12-31T22:30:00Z"
   }
  ]
 }
