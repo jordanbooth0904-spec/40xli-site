@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-28T19:14:59Z",
+ "updated": "2026-12-31T09:37:35Z",
  "cutoff": "2026-10-19T12:00:00Z",
- "lastMessageId": "1587164965473620090",
+ "lastMessageId": "1588031951166513336",
  "autoMatched": {
   "588053": "garrett-walden",
   "GARRETT D WALDEN": "garrett-walden",
@@ -118,15 +118,24 @@
    "recent": []
   },
   "kai-collymore": {
-   "irating": 4373,
+   "irating": 4380,
    "peak": 4851,
    "add": {
-    "starts": 55,
+    "starts": 56,
     "wins": 7,
     "top5": 19
    },
-   "lastRace": "2026-12-28T16:45:00Z",
+   "lastRace": "2026-12-31T02:15:00Z",
    "recent": [
+    {
+     "start": "2026-12-31T02:15:00Z",
+     "series": "INDYCAR Series - Oval - Fixed",
+     "track": "Kansas Speedway",
+     "finish": 9,
+     "field": 19,
+     "irating": 4380,
+     "change": 7
+    },
     {
      "start": "2026-12-28T16:45:00Z",
      "series": "ARCA Menards Series",
@@ -162,15 +171,6 @@
      "field": 23,
      "irating": 4383,
      "change": 26
-    },
-    {
-     "start": "2026-12-26T19:15:00Z",
-     "series": "NASCAR Class C Series - Fixed",
-     "track": "Talladega Superspeedway",
-     "finish": 11,
-     "field": 22,
-     "irating": 4357,
-     "change": -7
     }
    ]
   },
@@ -1631,6 +1631,19 @@
    "sof": "3159",
    "car": "ARCA Ford Mustang",
    "start": "2026-12-28T16:45:00Z"
+  },
+  {
+   "id": "1588031951166513336",
+   "code": "B6FADB",
+   "series": "INDYCAR Series - Oval - Fixed",
+   "track": "Kansas Speedway",
+   "finish": 9,
+   "field": 19,
+   "irating": 4380,
+   "change": 7,
+   "sof": "4078",
+   "car": "Dallara IR18",
+   "start": "2026-12-31T02:15:00Z"
   }
  ]
 }
