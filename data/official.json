@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-31T23:44:43Z",
+ "updated": "2027-01-01T07:17:49Z",
  "cutoff": "2026-10-19T12:00:00Z",
- "lastMessageId": "1588339619353600103",
+ "lastMessageId": "1588407330469576725",
  "autoMatched": {
   "588053": "garrett-walden",
   "GARRETT D WALDEN": "garrett-walden",
@@ -118,15 +118,42 @@
    "recent": []
   },
   "kai-collymore": {
-   "irating": 4380,
+   "irating": 4291,
    "peak": 4851,
    "add": {
-    "starts": 56,
-    "wins": 7,
-    "top5": 19
+    "starts": 59,
+    "wins": 8,
+    "top5": 21
    },
-   "lastRace": "2026-12-31T02:15:00Z",
+   "lastRace": "2027-01-01T03:15:00Z",
    "recent": [
+    {
+     "start": "2027-01-01T03:15:00Z",
+     "series": "INDYCAR Series - Oval - Fixed",
+     "track": "Kansas Speedway",
+     "finish": 1,
+     "field": 8,
+     "irating": 4291,
+     "change": 36
+    },
+    {
+     "start": "2027-01-01T02:15:00Z",
+     "series": "INDYCAR Series - Oval - Fixed",
+     "track": "Kansas Speedway",
+     "finish": 23,
+     "field": 26,
+     "irating": 4255,
+     "change": -134
+    },
+    {
+     "start": "2027-01-01T01:15:00Z",
+     "series": "INDYCAR Series - Oval - Fixed",
+     "track": "Kansas Speedway",
+     "finish": 4,
+     "field": 15,
+     "irating": 4389,
+     "change": 9
+    },
     {
      "start": "2026-12-31T02:15:00Z",
      "series": "INDYCAR Series - Oval - Fixed",
@@ -144,33 +171,6 @@
      "field": 20,
      "irating": 4373,
      "change": 68
-    },
-    {
-     "start": "2026-12-28T15:45:00Z",
-     "series": "ARCA Menards Series",
-     "track": "Michigan International Speedway",
-     "finish": 5,
-     "field": 19,
-     "irating": 4305,
-     "change": 23
-    },
-    {
-     "start": "2026-12-27T19:15:00Z",
-     "series": "NASCAR Class C Series - Fixed",
-     "track": "Talladega Superspeedway",
-     "finish": 23,
-     "field": 24,
-     "irating": 4282,
-     "change": -101
-    },
-    {
-     "start": "2026-12-27T02:15:00Z",
-     "series": "NASCAR Class C Series - Fixed",
-     "track": "Talladega Superspeedway",
-     "finish": 10,
-     "field": 23,
-     "irating": 4383,
-     "change": 26
     }
    ]
   },
@@ -197,15 +197,24 @@
    "recent": []
   },
   "corey-ennis": {
-   "irating": 2684,
+   "irating": 2741,
    "peak": 3388,
    "add": {
-    "starts": 4,
+    "starts": 5,
     "wins": 0,
-    "top5": 2
+    "top5": 3
    },
-   "lastRace": "2026-12-31T22:30:00Z",
+   "lastRace": "2027-01-01T00:00:00Z",
    "recent": [
+    {
+     "start": "2027-01-01T00:00:00Z",
+     "series": "NASCAR Class A Series - Fixed",
+     "track": "Rockingham Speedway",
+     "finish": 5,
+     "field": 21,
+     "irating": 2741,
+     "change": 57
+    },
     {
      "start": "2026-12-31T22:30:00Z",
      "series": "NASCAR Class A Series",
@@ -1688,6 +1697,58 @@
    "sof": "2299",
    "car": "NASCAR Cup Series Next Gen Toyota Camry",
    "start": "2026-12-31T22:30:00Z"
+  },
+  {
+   "id": "1588359651643228354",
+   "code": "A732C1",
+   "series": "NASCAR Class A Series - Fixed",
+   "track": "Rockingham Speedway",
+   "finish": 5,
+   "field": 21,
+   "irating": 2741,
+   "change": 57,
+   "sof": "2617",
+   "car": "NASCAR Cup Series Next Gen Toyota Camry",
+   "start": "2027-01-01T00:00:00Z"
+  },
+  {
+   "id": "1588379227256922207",
+   "code": "B6FADB",
+   "series": "INDYCAR Series - Oval - Fixed",
+   "track": "Kansas Speedway",
+   "finish": 4,
+   "field": 15,
+   "irating": 4389,
+   "change": 9,
+   "sof": "2411",
+   "car": "Dallara IR18",
+   "start": "2027-01-01T01:15:00Z"
+  },
+  {
+   "id": "1588398165420146803",
+   "code": "B6FADB",
+   "series": "INDYCAR Series - Oval - Fixed",
+   "track": "Kansas Speedway",
+   "finish": 23,
+   "field": 26,
+   "irating": 4255,
+   "change": -134,
+   "sof": "1796",
+   "car": "Dallara IR18",
+   "start": "2027-01-01T02:15:00Z"
+  },
+  {
+   "id": "1588407330469576725",
+   "code": "B6FADB",
+   "series": "INDYCAR Series - Oval - Fixed",
+   "track": "Kansas Speedway",
+   "finish": 1,
+   "field": 8,
+   "irating": 4291,
+   "change": 36,
+   "sof": "2098",
+   "car": "Dallara IR18",
+   "start": "2027-01-01T03:15:00Z"
   }
  ]
 }
