@@ -1,7 +1,7 @@
 {
- "updated": "2027-01-01T07:17:49Z",
+ "updated": "2027-01-01T16:49:01Z",
  "cutoff": "2026-10-19T12:00:00Z",
- "lastMessageId": "1588407330469576725",
+ "lastMessageId": "1588471352384295196",
  "autoMatched": {
   "588053": "garrett-walden",
   "GARRETT D WALDEN": "garrett-walden",
@@ -118,15 +118,24 @@
    "recent": []
   },
   "kai-collymore": {
-   "irating": 4291,
+   "irating": 4325,
    "peak": 4851,
    "add": {
-    "starts": 59,
+    "starts": 60,
     "wins": 8,
-    "top5": 21
+    "top5": 22
    },
-   "lastRace": "2027-01-01T03:15:00Z",
+   "lastRace": "2027-01-01T07:15:00Z",
    "recent": [
+    {
+     "start": "2027-01-01T07:15:00Z",
+     "series": "INDYCAR Series - Oval - Fixed",
+     "track": "Kansas Speedway",
+     "finish": 2,
+     "field": 17,
+     "irating": 4325,
+     "change": 34
+    },
     {
      "start": "2027-01-01T03:15:00Z",
      "series": "INDYCAR Series - Oval - Fixed",
@@ -162,15 +171,6 @@
      "field": 19,
      "irating": 4380,
      "change": 7
-    },
-    {
-     "start": "2026-12-28T16:45:00Z",
-     "series": "ARCA Menards Series",
-     "track": "Michigan International Speedway",
-     "finish": 1,
-     "field": 20,
-     "irating": 4373,
-     "change": 68
     }
    ]
   },
@@ -1749,6 +1749,19 @@
    "sof": "2098",
    "car": "Dallara IR18",
    "start": "2027-01-01T03:15:00Z"
+  },
+  {
+   "id": "1588471352384295196",
+   "code": "B6FADB",
+   "series": "INDYCAR Series - Oval - Fixed",
+   "track": "Kansas Speedway",
+   "finish": 2,
+   "field": 17,
+   "irating": 4325,
+   "change": 34,
+   "sof": "2152",
+   "car": "Dallara IR18",
+   "start": "2027-01-01T07:15:00Z"
   }
  ]
 }
