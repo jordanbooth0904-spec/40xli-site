@@ -1,7 +1,7 @@
 {
- "updated": "2027-01-01T23:52:56Z",
+ "updated": "2027-01-02T06:49:10Z",
  "cutoff": "2026-10-19T12:00:00Z",
- "lastMessageId": "1588654949368078387",
+ "lastMessageId": "1588806221723467879",
  "autoMatched": {
   "588053": "garrett-walden",
   "GARRETT D WALDEN": "garrett-walden",
@@ -118,15 +118,24 @@
    "recent": []
   },
   "kai-collymore": {
-   "irating": 4163,
+   "irating": 4161,
    "peak": 4851,
    "add": {
-    "starts": 64,
+    "starts": 65,
     "wins": 9,
     "top5": 24
    },
-   "lastRace": "2027-01-01T19:15:00Z",
+   "lastRace": "2027-01-02T05:15:00Z",
    "recent": [
+    {
+     "start": "2027-01-02T05:15:00Z",
+     "series": "INDYCAR Series - Oval - Fixed",
+     "track": "Kansas Speedway",
+     "finish": 8,
+     "field": 25,
+     "irating": 4161,
+     "change": -2
+    },
     {
      "start": "2027-01-01T19:15:00Z",
      "series": "INDYCAR Series - Oval - Fixed",
@@ -162,15 +171,6 @@
      "field": 15,
      "irating": 4365,
      "change": 40
-    },
-    {
-     "start": "2027-01-01T07:15:00Z",
-     "series": "INDYCAR Series - Oval - Fixed",
-     "track": "Kansas Speedway",
-     "finish": 2,
-     "field": 17,
-     "irating": 4325,
-     "change": 34
     }
    ]
   },
@@ -1814,6 +1814,19 @@
    "sof": "2960",
    "car": "Dallara IR18",
    "start": "2027-01-01T19:15:00Z"
+  },
+  {
+   "id": "1588806221723467879",
+   "code": "B6FADB",
+   "series": "INDYCAR Series - Oval - Fixed",
+   "track": "Kansas Speedway",
+   "finish": 8,
+   "field": 25,
+   "irating": 4161,
+   "change": -2,
+   "sof": "2329",
+   "car": "Dallara IR18",
+   "start": "2027-01-02T05:15:00Z"
   }
  ]
 }
